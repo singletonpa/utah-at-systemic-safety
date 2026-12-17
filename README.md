@@ -4,4 +4,4 @@ This repository is associated with a research project funded by the Utah Departm
 
 The objective was to develop a tool to identify and select countermeasures that can improve active transportation safety and reduce crashes and injuries experienced by pedestrians and bicycle users in Utah. The tool is being reviewed by UDOT and will be available at: [insert URL here when published]. 
 
-This repository contains the Scripts and some of the Data used to develop the tool or produced by the tool. Other datasets are available elsewhere online or are too large to store here. The final data used in the tool itself can be found on UDOT's systems. 
+This repository contains the [Scripts](/Scripts) and some of the [Data](/Data) used to develop the tool or produced by the tool. Other datasets are available elsewhere online or are too large to store here. The final data used in the tool itself can be found on UDOT's systems. This repository also contains the [User Guide](/User_Guide.pdf) and the [Developer Guide](Developer_Guide.pdf). 
